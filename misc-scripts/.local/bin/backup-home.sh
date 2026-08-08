@@ -1,4 +1,4 @@
-#!/bin/bash
+#!env bash
 
 # A script to perform incremental backups using rsync
 
@@ -7,7 +7,7 @@
 #set -o pipefail
 
 readonly SOURCE_DIR="${HOME}"
-readonly BACKUP_DIR="/media/bsahin/bruh/backup"
+readonly BACKUP_DIR="/run/media/bsahin/kioxia/backup"
 readonly DATETIME="$(date '+%Y-%m-%d_%H.%M.%S')"
 readonly BACKUP_PATH="${BACKUP_DIR}/${DATETIME}"
 readonly LATEST_LINK="${BACKUP_DIR}/latest"

@@ -28,13 +28,13 @@
 ;; up, `M-x eval-region' to execute elisp code, and 'M-x doom/reload-font' to
 ;; refresh your font settings. If Emacs still can't find your font, it likely
 ;; wasn't installed correctly. Font issues are rarely Doom issues!
-(setq doom-font (font-spec :family "CaskaydiaCove Nerd Font" :size 16))
+(setq doom-font (font-spec :family "IosevkaTermSlab Nerd Font" :size 16))
 
 ;; There are two ways to load a theme. Both assume the theme is installed and
 ;; available. You can either set `doom-theme' or manually load a theme with the
 ;; `load-theme' function. This is the default:
 (setq doom-theme 'catppuccin)
-(setq catppuccin-flavor 'frappe)
+(setq catppuccin-flavor 'macchiato)
 ;(catppuccin-reload)
 
 ;; This determines the style of line numbers in effect. If set to `nil', line

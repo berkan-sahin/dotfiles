@@ -32,9 +32,9 @@ bindkey -e
 
 export DENO_INSTALL="/home/bsahin/.deno"
 #export GEM_HOME="$(gem env user_gemhome)"
-export EDITOR=/usr/bin/nvim
+export EDITOR=$(which nvim)
 which podman 2>/dev/null >/dev/null && export DOCKER_HOST=unix:///run/user/$UID/podman/podman.sock
-export PATH=/usr/local/cuda/bin:$PATH:$DENO_INSTALL/bin:/usr/local/texlive/2023/bin/x86_64-linux:/home/bsahin/.emacs.d/bin:/home/bsahin/.config/emacs/bin:/home/bsahin/.local/bin:/home/bsahin/.local/share/gem/ruby/3.0.0/bin:/home/bsahin/.local/bin/statusbar
+export PATH=/usr/local/cuda/bin:$PATH:$DENO_INSTALL/bin:/usr/local/texlive/2023/bin/x86_64-linux:/home/bsahin/.emacs.d/bin:/home/bsahin/.config/emacs/bin:/home/bsahin/.local/bin:/home/bsahin/.local/share/gem/ruby/3.0.0/bin:/home/bsahin/bin:/home/bsahin/.local/bin/statusbar
 export LD_LIBRARY_PATH=/usr/local/cuda/lib:$PATH
 export QT_QPA_PLATFORM=xcb
 [[ -f /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
@@ -44,6 +44,8 @@ export QT_QPA_PLATFORM=xcb
 [[ -f ~/Documents/src/powerlevel10k/powerlevel10k.zsh-theme ]] && source ~/Documents/src/powerlevel10k/powerlevel10k.zsh-theme
 [[ -f /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme ]] && source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 
+[[ -f /run/current-system/sw/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && source /run/current-system/sw/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+[[ -f /run/current-system/sw/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source /run/current-system/sw/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 DISABLE_AUTO_TITLE="true"
 
 
@@ -62,16 +64,13 @@ alias ls="ls --color=auto"
 alias grep="grep --color=auto"
 [[ -x /usr/bin/nvim ]] && alias vim="nvim"
 [[ -x /usr/bin/nvim ]] && alias vi="nvim"
+which nvim 2>/dev/null >/dev/null && alias vi="nvim"
+which nvim 2>/dev/null >/dev/null && alias vim="nvim"
 alias ll="ls --color=auto -lAh"
-[[ -x /usr/bin/exa ]] && alias ls="exa" && alias ll="exa -lah --git" && alias tree="exa -l --tree --git"
-[[ -x /usr/bin/eza ]] && alias ls="eza" && alias ll="eza -lah --git" && alias tree="eza -l --tree --git"
-# use kitten ssh (the best invention of 21st century, while ssh itself is the best invention of 20th century)
-if [[ $TERM == "xterm-kitty" ]]; then
-  alias s="kitten ssh"
-  alias ssh="kitten ssh"
-else
-  alias s="ssh"
-fi
+#[[ -x /usr/bin/exa ]] && alias ls="exa" && alias ll="exa -lah --git" && alias tree="exa -l --tree --git"
+#[[ -x /usr/bin/eza ]] && alias ls="eza" && alias ll="eza -lah --git" && alias tree="eza -l --tree --git"
+which eza 2>/dev/null >/dev/null && alias ls="eza" && alias ll="eza -lah --git" && alias tree="eza -l --tree --git"
+
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
@@ -97,3 +96,4 @@ unset __conda_setup
 
 # Add RVM to PATH for scripting. Make sure this is the last PATH variable change.
 export PATH="$HOME/.rvm/bin:$PATH"
+export PATH="/home/bsahin/.pixi/bin:$PATH"
