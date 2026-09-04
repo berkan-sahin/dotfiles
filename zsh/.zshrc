@@ -97,3 +97,8 @@ unset __conda_setup
 # Add RVM to PATH for scripting. Make sure this is the last PATH variable change.
 export PATH="$HOME/.rvm/bin:$PATH"
 export PATH="/home/bsahin/.pixi/bin:$PATH"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/bsahin/.lmstudio/bin"
+# End of LM Studio CLI section
+

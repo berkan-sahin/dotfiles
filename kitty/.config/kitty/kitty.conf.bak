@@ -4,7 +4,7 @@ include current-theme.conf
 # END_KITTY_THEME
 #
 # font_family IosevkaTermSlab NFM
-font_size 11
+font_size 16
 =======
 
 
@@ -16,7 +16,7 @@ tab_bar_style           powerline
 #tab_powerline_style    slanted
 
 # BEGIN_KITTY_FONTS
-font_family      family='IosevkaTermSlab Nerd Font Mono' postscript_name=IosevkaTermSlabNFM
+font_family      family="Iosevka Nerd Font Mono"
 bold_font        auto
 italic_font      auto
 bold_italic_font auto

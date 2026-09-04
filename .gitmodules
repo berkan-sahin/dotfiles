@@ -4,3 +4,6 @@
 [submodule "darwin/darwin"]
 	path = darwin/darwin
 	url = git@github.com:berkan-sahin/nix-darwin
+[submodule "hammerspoon/.hammerspoon/Spoons/PaperWM.spoon"]
+	path = hammerspoon/.hammerspoon/Spoons/PaperWM.spoon
+	url = git@github.com:mogenson/PaperWM.spoon
