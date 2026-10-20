@@ -71,7 +71,6 @@ alias ll="ls --color=auto -lAh"
 #[[ -x /usr/bin/eza ]] && alias ls="eza" && alias ll="eza -lah --git" && alias tree="eza -l --tree --git"
 which eza 2>/dev/null >/dev/null && alias ls="eza" && alias ll="eza -lah --git" && alias tree="eza -l --tree --git"
 
-
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
@@ -80,14 +79,14 @@ which eza 2>/dev/null >/dev/null && alias ls="eza" && alias ll="eza -lah --git" 
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/opt/anaconda/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
+__conda_setup="$('/home/bsahin/miniconda3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
 if [ $? -eq 0 ]; then
     eval "$__conda_setup"
 else
-    if [ -f "/opt/anaconda/etc/profile.d/conda.sh" ]; then
-        . "/opt/anaconda/etc/profile.d/conda.sh"
+    if [ -f "/home/bsahin/miniconda3/etc/profile.d/conda.sh" ]; then
+        . "/home/bsahin/miniconda3/etc/profile.d/conda.sh"
     else
-        export PATH="/opt/anaconda/bin:$PATH"
+        export PATH="/home/bsahin/miniconda3/bin:$PATH"
     fi
 fi
 unset __conda_setup
@@ -97,8 +96,6 @@ unset __conda_setup
 # Add RVM to PATH for scripting. Make sure this is the last PATH variable change.
 export PATH="$HOME/.rvm/bin:$PATH"
 export PATH="/home/bsahin/.pixi/bin:$PATH"
-
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/bsahin/.lmstudio/bin"
 # End of LM Studio CLI section
-

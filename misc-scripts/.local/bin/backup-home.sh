@@ -7,7 +7,7 @@
 #set -o pipefail
 
 readonly SOURCE_DIR="${HOME}"
-readonly BACKUP_DIR="/run/media/bsahin/kioxia/backup"
+readonly BACKUP_DIR="/mnt/alkanlab-hdd/berkan-backup/laptop"
 readonly DATETIME="$(date '+%Y-%m-%d_%H.%M.%S')"
 readonly BACKUP_PATH="${BACKUP_DIR}/${DATETIME}"
 readonly LATEST_LINK="${BACKUP_DIR}/latest"
