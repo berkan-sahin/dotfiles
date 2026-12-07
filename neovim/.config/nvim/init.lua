@@ -12,4 +12,6 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("vim-options")
-require("lazy").setup("plugins")
+-- Neovim < 0.12 uses nvim-treesitter `master`, so it gets its own lockfile
+local lockfile = vim.fn.has("nvim-0.12") == 1 and "lazy-lock.json" or "lazy-lock-legacy.json"
+require("lazy").setup("plugins", { lockfile = vim.fn.stdpath("config") .. "/" .. lockfile })
