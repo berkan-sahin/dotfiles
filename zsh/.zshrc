@@ -43,6 +43,7 @@ export QT_QPA_PLATFORM=xcb
 [[ -f /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 [[ -f ~/Documents/src/powerlevel10k/powerlevel10k.zsh-theme ]] && source ~/Documents/src/powerlevel10k/powerlevel10k.zsh-theme
 [[ -f /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme ]] && source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
+[[ -f /run/current-system/sw/share/zsh-powerlevel10k/powerlevel10k.zsh-theme ]] && source /run/current-system/sw/share/zsh-powerlevel10k/powerlevel10k.zsh-theme
 
 [[ -f /run/current-system/sw/share/zsh-autosuggestions/zsh-autosuggestions.zsh ]] && source /run/current-system/sw/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 [[ -f /run/current-system/sw/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]] && source /run/current-system/sw/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
